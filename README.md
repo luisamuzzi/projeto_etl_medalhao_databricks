@@ -56,6 +56,8 @@ As transformações realizadas foram:
 
 - Remoção de duplicatas;
 
+- Criação da coluna TotalSales (Quantity x UnityPrice);
+
 - Ajuste da coluna InvoiceDate para exibir apenas a data (sem a informação de hora) e no formato correto de data.
 
 **Ingestão da camada silver para a gold:**
